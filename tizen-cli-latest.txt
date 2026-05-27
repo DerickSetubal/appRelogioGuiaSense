@@ -1,0 +1,200 @@
+﻿2026-05-27 01:05:53,609 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:05:53,613 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:06:08,058 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:06:08,063 [TRACE] Main.java(132) - Argument count:9
+2026-05-27 01:06:08,108 [TRACE] PackageCLI.java(1183) - Execute PackageCLI...
+2026-05-27 01:06:08,109 [TRACE] PackageCLI.java(1185) - getRealWorkingPath: C:\Users\User\Documents\appRelogioGuiaSense\tizen-watch\.buildResult
+2026-05-27 01:06:09,113 [ERROR] AbstractCLI.java(93) - org.tizen.common.sign.exception.CertificationException: Invaild password
+java.lang.IllegalStateException: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.core.command.policy.UncaughtExceptionHandlingPolicy.uncaughtException(UncaughtExceptionHandlingPolicy.java:84)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:179)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:150)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.getSigningProfile(SignCLICommand.java:139)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:73)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:58)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:205)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:77)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.ide.shell.PackageCLI.doPackageForWgt(PackageCLI.java:898)
+	at org.tizen.ncli.ide.shell.PackageCLI.execute(PackageCLI.java:1258)
+	at org.tizen.ncli.ide.shell.AbstractCLI.execute(AbstractCLI.java:91)
+	at org.tizen.ncli.ide.shell.Main.run(Main.java:187)
+	at org.tizen.ncli.ide.shell.Main.main(Main.java:119)
+Caused by: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.checkPkcs12Password(ReadSigningProfileFileCommand.java:131)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.validateSigningInfo(ReadSigningProfileFileCommand.java:146)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.run(ReadSigningProfileFileCommand.java:101)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:164)
+	... 13 more
+2026-05-27 01:06:09,115 [ERROR] Main.java(195) - org.tizen.common.sign.exception.CertificationException: Invaild password
+2026-05-27 01:06:43,022 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:06:43,028 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:06:43,038 [TRACE] ConfigCLI.java(51) - setConfigProperty list
+2026-05-27 01:06:43,045 [TRACE] Main.java(143) - key:metaVar_keyValue, value:<key>=<value>
+2026-05-27 01:06:43,045 [TRACE] Main.java(143) - key:usage_ConfigSetting, value:Setting Tizen CLI config with given key=value pair
+2026-05-27 01:06:43,046 [TRACE] Main.java(154) - cli-config
+2026-05-27 01:06:43,049 [TRACE] Main.java(160) - currentCmdInfo: CommandInfo [subCmdImpl=class org.tizen.ncli.ide.shell.ConfigCLI, commandName=cli-config, usage=Configure the Tizen command line interface.]
+2026-05-27 01:06:43,064 [TRACE] Main.java(165) - command:cli-config
+2026-05-27 01:06:50,534 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:06:50,537 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:06:50,568 [TRACE] ConfigCLI.java(76) - Execute configCLI...
+2026-05-27 01:07:21,248 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:07:21,253 [TRACE] Main.java(132) - Argument count:9
+2026-05-27 01:07:21,297 [TRACE] PackageCLI.java(1183) - Execute PackageCLI...
+2026-05-27 01:07:21,297 [TRACE] PackageCLI.java(1185) - getRealWorkingPath: C:\Users\User\Documents\appRelogioGuiaSense\tizen-watch\.buildResult
+2026-05-27 01:07:22,337 [ERROR] AbstractCLI.java(93) - org.tizen.common.sign.exception.CertificationException: Invaild password
+java.lang.IllegalStateException: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.core.command.policy.UncaughtExceptionHandlingPolicy.uncaughtException(UncaughtExceptionHandlingPolicy.java:84)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:179)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:150)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.getSigningProfile(SignCLICommand.java:139)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:73)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:58)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:205)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:77)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.ide.shell.PackageCLI.doPackageForWgt(PackageCLI.java:898)
+	at org.tizen.ncli.ide.shell.PackageCLI.execute(PackageCLI.java:1258)
+	at org.tizen.ncli.ide.shell.AbstractCLI.execute(AbstractCLI.java:91)
+	at org.tizen.ncli.ide.shell.Main.run(Main.java:187)
+	at org.tizen.ncli.ide.shell.Main.main(Main.java:119)
+Caused by: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.checkPkcs12Password(ReadSigningProfileFileCommand.java:131)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.validateSigningInfo(ReadSigningProfileFileCommand.java:146)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.run(ReadSigningProfileFileCommand.java:101)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:164)
+	... 13 more
+2026-05-27 01:07:22,341 [ERROR] Main.java(195) - org.tizen.common.sign.exception.CertificationException: Invaild password
+2026-05-27 01:08:02,386 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:08:02,390 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:08:14,450 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:08:14,454 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:08:45,528 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:08:45,538 [TRACE] Main.java(132) - Argument count:19
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(99) - Start certificate generation.
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(101) - [Argument] Alias: guiaSenseAuth, Password: Sign1234
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(102) - [Argument] Filename: guiaSenseAuthor
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(103) - [Argument] Country: BR
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(104) - [Argument] State: null
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(105) - [Argument] City: null
+2026-05-27 01:08:45,582 [TRACE] GenerateCertificateCLI.java(106) - [Argument] Organization: Guia Sense
+2026-05-27 01:08:45,583 [TRACE] GenerateCertificateCLI.java(107) - [Argument] Organization Unit: null
+2026-05-27 01:08:45,583 [TRACE] GenerateCertificateCLI.java(108) - [Argument] Email: contato@guiaSense.com
+2026-05-27 01:08:45,583 [TRACE] GenerateCertificateCLI.java(109) - [Argument] Name: Guia Sense
+2026-05-27 01:08:45,583 [TRACE] GenerateCertificateCLI.java(193) - Current working directory: .\signing
+2026-05-27 01:08:47,836 [TRACE] GenerateCertificateCLI.java(159) - Finish certificate generation.
+2026-05-27 01:09:08,263 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:09:08,267 [TRACE] Main.java(132) - Argument count:10
+2026-05-27 01:09:08,315 [TRACE] SecurityProfilesCLI.java(58) - Begin SecuriyProfilesCLI...
+2026-05-27 01:09:08,880 [TRACE] SecurityProfilesCLI.java(68) - Finish SecuriyProfilesCLI...
+2026-05-27 01:09:18,814 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:09:18,817 [TRACE] Main.java(132) - Argument count:9
+2026-05-27 01:09:18,856 [TRACE] PackageCLI.java(1183) - Execute PackageCLI...
+2026-05-27 01:09:18,857 [TRACE] PackageCLI.java(1185) - getRealWorkingPath: C:\Users\User\Documents\appRelogioGuiaSense\tizen-watch\.buildResult
+2026-05-27 01:09:20,285 [ERROR] AbstractCLI.java(93) - org.tizen.common.sign.exception.CertificationException: Invaild password
+java.lang.IllegalStateException: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.core.command.policy.UncaughtExceptionHandlingPolicy.uncaughtException(UncaughtExceptionHandlingPolicy.java:84)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:179)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:150)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.getSigningProfile(SignCLICommand.java:139)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:73)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:58)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:205)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:77)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.ide.shell.PackageCLI.doPackageForWgt(PackageCLI.java:898)
+	at org.tizen.ncli.ide.shell.PackageCLI.execute(PackageCLI.java:1258)
+	at org.tizen.ncli.ide.shell.AbstractCLI.execute(AbstractCLI.java:91)
+	at org.tizen.ncli.ide.shell.Main.run(Main.java:187)
+	at org.tizen.ncli.ide.shell.Main.main(Main.java:119)
+Caused by: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.checkPkcs12Password(ReadSigningProfileFileCommand.java:131)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.validateSigningInfo(ReadSigningProfileFileCommand.java:146)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.run(ReadSigningProfileFileCommand.java:101)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:164)
+	... 13 more
+2026-05-27 01:09:20,287 [ERROR] Main.java(195) - org.tizen.common.sign.exception.CertificationException: Invaild password
+2026-05-27 01:09:44,260 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:09:44,264 [TRACE] Main.java(132) - Argument count:6
+2026-05-27 01:09:44,314 [TRACE] SecurityProfilesCLI.java(58) - Begin SecuriyProfilesCLI...
+2026-05-27 01:09:44,836 [TRACE] SecurityProfilesCLI.java(68) - Finish SecuriyProfilesCLI...
+2026-05-27 01:09:57,876 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:09:57,880 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:10:01,168 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:10:01,174 [TRACE] Main.java(132) - Argument count:5
+2026-05-27 01:10:01,183 [TRACE] ConfigCLI.java(51) - setConfigProperty profiles.path
+2026-05-27 01:10:01,190 [TRACE] Main.java(143) - key:metaVar_keyValue, value:<key>=<value>
+2026-05-27 01:10:01,190 [TRACE] Main.java(143) - key:usage_ConfigSetting, value:Setting Tizen CLI config with given key=value pair
+2026-05-27 01:10:01,190 [TRACE] Main.java(154) - cli-config
+2026-05-27 01:10:01,190 [TRACE] Main.java(160) - currentCmdInfo: CommandInfo [subCmdImpl=class org.tizen.ncli.ide.shell.ConfigCLI, commandName=cli-config, usage=Configure the Tizen command line interface.]
+2026-05-27 01:10:01,199 [TRACE] Main.java(165) - command:cli-config
+2026-05-27 01:10:02,464 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:10:02,467 [TRACE] Main.java(132) - Argument count:5
+2026-05-27 01:10:02,478 [TRACE] ConfigCLI.java(51) - setConfigProperty default.profiles.path
+2026-05-27 01:10:02,483 [TRACE] Main.java(143) - key:metaVar_keyValue, value:<key>=<value>
+2026-05-27 01:10:02,483 [TRACE] Main.java(143) - key:usage_ConfigSetting, value:Setting Tizen CLI config with given key=value pair
+2026-05-27 01:10:02,483 [TRACE] Main.java(154) - cli-config
+2026-05-27 01:10:02,483 [TRACE] Main.java(160) - currentCmdInfo: CommandInfo [subCmdImpl=class org.tizen.ncli.ide.shell.ConfigCLI, commandName=cli-config, usage=Configure the Tizen command line interface.]
+2026-05-27 01:10:02,494 [TRACE] Main.java(165) - command:cli-config
+2026-05-27 01:10:03,748 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:10:03,752 [TRACE] Main.java(132) - Argument count:4
+2026-05-27 01:10:03,783 [TRACE] ConfigCLI.java(76) - Execute configCLI...
+2026-05-27 01:10:44,585 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:10:44,588 [TRACE] Main.java(132) - Argument count:9
+2026-05-27 01:10:44,624 [TRACE] PackageCLI.java(1183) - Execute PackageCLI...
+2026-05-27 01:10:44,625 [TRACE] PackageCLI.java(1185) - getRealWorkingPath: C:\Users\User\Documents\appRelogioGuiaSense\tizen-watch\.buildResult
+2026-05-27 01:10:45,578 [ERROR] AbstractCLI.java(93) - org.tizen.common.sign.exception.CertificationException: Invaild password
+java.lang.IllegalStateException: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.core.command.policy.UncaughtExceptionHandlingPolicy.uncaughtException(UncaughtExceptionHandlingPolicy.java:84)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:179)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:150)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.getSigningProfile(SignCLICommand.java:139)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:73)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:58)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:205)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:77)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.ide.shell.PackageCLI.doPackageForWgt(PackageCLI.java:898)
+	at org.tizen.ncli.ide.shell.PackageCLI.execute(PackageCLI.java:1258)
+	at org.tizen.ncli.ide.shell.AbstractCLI.execute(AbstractCLI.java:91)
+	at org.tizen.ncli.ide.shell.Main.run(Main.java:187)
+	at org.tizen.ncli.ide.shell.Main.main(Main.java:119)
+Caused by: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.checkPkcs12Password(ReadSigningProfileFileCommand.java:131)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.validateSigningInfo(ReadSigningProfileFileCommand.java:146)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.run(ReadSigningProfileFileCommand.java:101)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:164)
+	... 13 more
+2026-05-27 01:10:45,580 [ERROR] Main.java(195) - org.tizen.common.sign.exception.CertificationException: Invaild password
+2026-05-27 01:17:22,457 [TRACE] Main.java(131) - Start running Tizen CLI Main class...
+2026-05-27 01:17:22,460 [TRACE] Main.java(132) - Argument count:11
+2026-05-27 01:17:22,496 [TRACE] PackageCLI.java(1183) - Execute PackageCLI...
+2026-05-27 01:17:22,497 [TRACE] PackageCLI.java(1185) - getRealWorkingPath: C:\Users\User\Documents\appRelogioGuiaSense\tizen-watch\.buildResult
+2026-05-27 01:17:23,446 [ERROR] AbstractCLI.java(93) - org.tizen.common.sign.exception.CertificationException: Invaild password
+java.lang.IllegalStateException: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.core.command.policy.UncaughtExceptionHandlingPolicy.uncaughtException(UncaughtExceptionHandlingPolicy.java:84)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:179)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:150)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.getSigningProfile(SignCLICommand.java:139)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:73)
+	at org.tizen.ncli.subcommands.sign.SignCLICommand.call(SignCLICommand.java:58)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:205)
+	at org.tizen.ncli.subcommands.packages.PackageCLICommand.call(PackageCLICommand.java:77)
+	at org.tizen.ncli.subcommands.AbstractSubCommand.runCommand(AbstractSubCommand.java:76)
+	at org.tizen.ncli.ide.shell.PackageCLI.doPackageForWgt(PackageCLI.java:898)
+	at org.tizen.ncli.ide.shell.PackageCLI.execute(PackageCLI.java:1258)
+	at org.tizen.ncli.ide.shell.AbstractCLI.execute(AbstractCLI.java:91)
+	at org.tizen.ncli.ide.shell.Main.run(Main.java:187)
+	at org.tizen.ncli.ide.shell.Main.main(Main.java:119)
+Caused by: org.tizen.common.sign.exception.CertificationException: Invaild password
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.checkPkcs12Password(ReadSigningProfileFileCommand.java:131)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.validateSigningInfo(ReadSigningProfileFileCommand.java:146)
+	at org.tizen.common.sign.command.ReadSigningProfileFileCommand.run(ReadSigningProfileFileCommand.java:101)
+	at org.tizen.common.core.command.Executor.execute(Executor.java:164)
+	... 13 more
+2026-05-27 01:17:23,449 [ERROR] Main.java(195) - org.tizen.common.sign.exception.CertificationException: Invaild password

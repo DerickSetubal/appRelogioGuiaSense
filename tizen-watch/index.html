@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Guia Sense Watch</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <main class="screen">
+        <header>
+            <h1>Guia Sense</h1>
+            <p>Assistência por Bluetooth</p>
+        </header>
+
+        <section class="card">
+            <div class="card-header">Conexão do Óculos</div>
+            <button id="connectBtn" class="primary">Conectar ao Óculos</button>
+            <p id="statusLabel" class="status">⚪ Desconectado</p>
+        </section>
+
+        <section class="card">
+            <div class="card-header">Status do Sensor</div>
+            <div class="row"><span>Distância</span><strong id="distanceValue">--- m</strong></div>
+            <div class="row"><span>Intensidade</span><strong id="intensityValue">---</strong></div>
+            <div class="row"><span>Vibração</span><strong id="vibrationLabel">Desligada</strong></div>
+            <div class="meter">
+                <div id="intensityBar" class="meter-fill"></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="card-header">Configuração do Alcance</div>
+            <div class="preset-row">
+                <button class="preset" data-value="1.0">Perto</button>
+                <button class="preset" data-value="1.5">Médio</button>
+            </div>
+            <div class="slider-row">
+                <input id="rangeSlider" type="range" min="50" max="200" value="100" />
+            </div>
+            <div class="range-values">
+                <span>0,50m</span>
+                <span id="currentRange">1,00m</span>
+                <span>2,00m</span>
+            </div>
+            <button id="saveBtn" class="secondary">Salvar Configuração</button>
+            <p id="feedbackText" class="feedback"></p>
+        </section>
+
+        <section class="card small-card">
+            <div class="card-header">Como funciona</div>
+            <p>Distância &lt; 0,60m → Vibração Forte<br>
+               0,60m - 0,80m → Vibração Média<br>
+               0,80m - 1,00m → Vibração Leve<br>
+               &gt; 1,00m → Sem Vibração</p>
+        </section>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script>
+        var firebaseConfig = {
+            apiKey: "AIzaSyASWi0p3RR5dWAGByXo761G01Wfs1LF0ww",
+            authDomain: "guiasense.firebaseapp.com",
+            databaseURL: "https://guiasense-default-rtdb.firebaseio.com",
+            projectId: "guiasense",
+            storageBucket: "guiasense.firebasestorage.app",
+            messagingSenderId: "658225888828",
+            appId: "1:658225888828:android:1aaecef723f0452db24d39"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>

@@ -1,0 +1,142 @@
+:root {
+    color-scheme: dark;
+    background: #121212;
+    color: #f5f5f5;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    background: radial-gradient(circle at top, #1e88e5 0%, #0d47a1 55%, #0b2c51 100%);
+}
+
+.screen {
+    width: 100%;
+    max-width: 420px;
+    padding: 10px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+header p {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: #cfd8dc;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.card-header {
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+button {
+    width: 100%;
+    min-height: 38px;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button.primary {
+    background: #1e88e5;
+    color: #ffffff;
+}
+
+button.secondary {
+    background: #43a047;
+    color: #ffffff;
+}
+
+.preset-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.preset {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e3f2fd;
+}
+
+input[type='range'] {
+    width: 100%;
+    accent-color: #1e88e5;
+}
+
+.range-values {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    color: #b0bec5;
+    margin: 6px 0 10px;
+}
+
+.meter {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    height: 10px;
+    overflow: hidden;
+}
+
+.meter-fill {
+    width: 0%;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ffb300, #f57c00);
+    transition: width 0.2s ease;
+}
+
+.status {
+    color: #cfd8dc;
+    margin-top: 10px;
+    font-size: 0.88rem;
+}
+
+.feedback {
+    margin-top: 8px;
+    font-size: 0.82rem;
+    color: #a5d6a7;
+}
+
+.small-card p {
+    font-size: 0.83rem;
+    line-height: 1.4;
+    color: #eceff1;
+    margin: 0;
+}

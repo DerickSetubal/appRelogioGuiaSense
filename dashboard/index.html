@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GuiaSense Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>GuiaSense Dashboard</h1>
+    <p class="subtitle">Controle o hardware e veja os dados ao vivo</p>
+
+    <section class="card">
+      <h2>Status do Hardware</h2>
+      <div class="row"><span>Conexão:</span><strong id="statusLabel">Desconectado</strong></div>
+      <div class="row"><span>Distância:</span><strong id="distanceValue">---</strong></div>
+      <div class="row"><span>Intensidade:</span><strong id="intensityValue">---</strong></div>
+      <div class="row"><span>Vibração:</span><strong id="vibrationLabel">---</strong></div>
+      <div class="bar"><div class="bar-fill" id="intensityBar"></div></div>
+    </section>
+
+    <section class="card">
+      <h2>Configuração do Alcance</h2>
+      <div class="modes">
+        <button class="mode" data-value="1.00">Perto (1,00m)</button>
+        <button class="mode" data-value="1.50">Médio (1,50m)</button>
+      </div>
+      <label class="sim-label" for="rangeInput">Ajuste Manual:</label>
+      <input id="rangeInput" type="range" min="50" max="200" value="100" />
+      <div class="range-info">
+        <span>0,50m</span>
+        <strong id="rangeValue">1,00m</strong>
+        <span>2,00m</span>
+      </div>
+      <button id="btnSave" class="success">Salvar Configuração</button>
+      <p id="feedbackText" class="feedback"></p>
+    </section>
+
+    <section class="card">
+      <h2>Como funciona</h2>
+      <pre id="infoHelp" class="info"></pre>
+    </section>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+  <script>
+    var firebaseConfig = {
+      apiKey: "AIzaSyASWi0p3RR5dWAGByXo761G01Wfs1LF0ww",
+      authDomain: "guiasense.firebaseapp.com",
+      databaseURL: "https://guiasense-default-rtdb.firebaseio.com",
+      projectId: "guiasense",
+      storageBucket: "guiasense.firebasestorage.app",
+      messagingSenderId: "658225888828",
+      appId: "1:658225888828:android:1aaecef723f0452db24d39"
+    };
+    firebase.initializeApp(firebaseConfig);
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
