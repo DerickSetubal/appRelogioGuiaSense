@@ -256,4 +256,33 @@ function initialize() {
     bindEvents();
 }
 
-window.onload = initialize;
+// Initialize with anonymous Firebase auth when available
+function initializeWithAuth() {
+    setStatus('Desconectado', false);
+    rangeSlider.value = String((calibrationRange - 0.5) / 1.5 * 100);
+    updateRangeDisplay(rangeSlider.value);
+    initHaptic();
+    bindEvents();
+    if (firebaseEnabled) {
+        if (!firebase.auth) {
+            console.warn('firebase.auth não disponível');
+            return;
+        }
+        firebase.auth().onAuthStateChanged(user => {
+            if (user) {
+                console.log('Tizen app autenticado', user.uid);
+                listenDeviceStatus();
+            } else {
+                firebase.auth().signInAnonymously().catch(err => console.error('Falha auth anon:', err));
+            }
+        });
+    }
+}
+
+window.onload = function() {
+    if (firebaseEnabled) {
+        initializeWithAuth();
+    } else {
+        initialize();
+    }
+};

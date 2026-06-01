@@ -44,7 +44,24 @@ function listenDeviceStatus() {
 
 function initialize() {
   setStatus('Desconectado', false);
-  listenDeviceStatus();
+  if (firebaseEnabled) {
+    // Authenticate anonymously and then start listening
+    if (!firebase.auth) {
+      console.warn('firebase.auth não está disponível');
+      listenDeviceStatus();
+      return;
+    }
+    firebase.auth().onAuthStateChanged(user => {
+      if (user) {
+        console.log('Autenticado anonimamente', user.uid);
+        listenDeviceStatus();
+      } else {
+        firebase.auth().signInAnonymously().catch(err => console.error('Falha auth anon:', err));
+      }
+    });
+  } else {
+    listenDeviceStatus();
+  }
 }
 
 window.onload = initialize;
