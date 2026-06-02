@@ -28,32 +28,6 @@
                 <div id="intensityBar" class="meter-fill"></div>
             </div>
         </section>
-
-        <section class="card">
-            <div class="card-header">Configuração do Alcance</div>
-            <div class="preset-row">
-                <button class="preset" data-value="1.0">Perto</button>
-                <button class="preset" data-value="1.5">Médio</button>
-            </div>
-            <div class="slider-row">
-                <input id="rangeSlider" type="range" min="50" max="200" value="100" />
-            </div>
-            <div class="range-values">
-                <span>0,50m</span>
-                <span id="currentRange">1,00m</span>
-                <span>2,00m</span>
-            </div>
-            <button id="saveBtn" class="secondary">Salvar Configuração</button>
-            <p id="feedbackText" class="feedback"></p>
-        </section>
-
-        <section class="card small-card">
-            <div class="card-header">Como funciona</div>
-            <p>Distância &lt; 0,60m → Vibração Forte<br>
-               0,60m - 0,80m → Vibração Média<br>
-               0,80m - 1,00m → Vibração Leve<br>
-               &gt; 1,00m → Sem Vibração</p>
-        </section>
     </main>
 
     <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
