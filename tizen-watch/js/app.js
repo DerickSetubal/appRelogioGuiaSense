@@ -265,17 +265,18 @@ function initializeWithAuth() {
     bindEvents();
     if (firebaseEnabled) {
         if (!firebase.auth) {
-            console.warn('firebase.auth não disponível');
-            return;
+            console.warn('firebase.auth não disponível, prosseguindo sem autenticação');
+            listenDeviceStatus();
+        } else {
+            firebase.auth().onAuthStateChanged(user => {
+                if (user) {
+                    console.log('Tizen app autenticado', user.uid);
+                    listenDeviceStatus();
+                } else {
+                    firebase.auth().signInAnonymously().catch(err => console.error('Falha auth anon:', err));
+                }
+            });
         }
-        firebase.auth().onAuthStateChanged(user => {
-            if (user) {
-                console.log('Tizen app autenticado', user.uid);
-                listenDeviceStatus();
-            } else {
-                firebase.auth().signInAnonymously().catch(err => console.error('Falha auth anon:', err));
-            }
-        });
     }
 }
 

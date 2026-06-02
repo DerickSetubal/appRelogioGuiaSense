@@ -1,12 +1,12 @@
 {
   "rules": {
     "estado_dispositivo": {
-      ".read": "auth != null",
-      ".write": "auth != null"
+      ".read": true,
+      ".write": true
     },
     "configuracoes": {
-      ".read": "auth != null",
-      ".write": "auth != null"
+      ".read": true,
+      ".write": true
     },
     ".read": false,
     ".write": false
