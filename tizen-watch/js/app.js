@@ -17,7 +17,7 @@ let calibrationRange = Number(localStorage.getItem('guiaSenseRange')) || 1.0;
 let liveListener = null;
 const firebaseEnabled = typeof firebase !== 'undefined' && firebase.database;
 const firebaseConfig = {
-    apiKey: "AIzaSyASWi0p3RR5dWAGByXo761G01Wfs1LF0ww",
+    apiKey: "AIzaSyBDA9Sao0jGoXUKqLYDLxNOUwrviUi5Z14",
     authDomain: "guiasense.firebaseapp.com",
     databaseURL: "https://guiasense-default-rtdb.firebaseio.com",
     projectId: "guiasense",
