@@ -1,14 +1,16 @@
 {
   "rules": {
-    "estado_dispositivo": {
-      ".read": true,
-      ".write": true
-    },
     "configuracoes": {
-      ".read": true,
-      ".write": true
+      ".read": "auth != null",
+      ".write": "auth != null"
     },
-    ".read": false,
-    ".write": false
+    "estado_dispositivo": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "credenciais_wifi": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
   }
 }
