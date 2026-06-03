@@ -146,19 +146,24 @@ function connectToGlasses() {
 function initialize() {
     setStatus('Desconectado', false);
     connectBtn.addEventListener('click', connectToGlasses);
-    
+
     if (firebaseEnabled) {
-        if (!firebase.auth) {
-            console.warn('firebase.auth não disponível, prosseguindo sem autenticação');
-            return;
+        // If auth is available, sign in anonymously then auto-connect.
+        if (firebase.auth) {
+            firebase.auth().onAuthStateChanged(user => {
+                if (user) {
+                    console.log('Tizen app autenticado', user.uid);
+                    // Auto-connect after successful auth
+                    if (!isConnected) connectToGlasses();
+                } else {
+                    firebase.auth().signInAnonymously().catch(err => console.error('Falha auth anon:', err));
+                }
+            });
+        } else {
+            // No auth module available; still auto-connect to listen if DB rules allow it
+            console.warn('firebase.auth não disponível, conectando sem autenticação');
+            if (!isConnected) connectToGlasses();
         }
-        firebase.auth().onAuthStateChanged(user => {
-            if (user) {
-                console.log('Tizen app autenticado', user.uid);
-            } else {
-                firebase.auth().signInAnonymously().catch(err => console.error('Falha auth anon:', err));
-            }
-        });
     }
 }
 
